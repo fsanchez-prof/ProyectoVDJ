@@ -33,7 +33,7 @@ public class StairsController : MonoBehaviour
         if (OnStairs == false)
         {
             OnStairs = true;
-            controller.Climb(true);
+            //controller.Climb(true);
         }
     }
 
@@ -42,7 +42,7 @@ public class StairsController : MonoBehaviour
         if (OnStairs == true)
         {
             OnStairs = false;
-            controller.Climb(false);
+            //controller.Climb(false);
         }
     }
 
